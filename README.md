@@ -1,2 +1,2 @@
-# Marvelous-Infosystems-Python-Programmming-Assignments
+# Marvelous-Infosystems-Python-Programmming-ASSIGNMENTS
 MARVELOUS INFOSYSTEMS PYTHON PROGRAMMING ASSIGNMENTS
